@@ -1,4 +1,4 @@
- const socket = io('ws://localhost:3500');
+ const socket = io();
 
  
 const msgInput = document.querySelector('#message')
